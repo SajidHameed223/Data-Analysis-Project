@@ -48,5 +48,5 @@ This project analyzes sales data from multiple CSV files, performs data cleaning
 - iPhone and Lightning Cable were frequently bought together.  
 
 ## 🔗 Link
-- [Sajid Hameed]([(https://www.linkedin.com/in/sajid-hameed-9616a7266/))  
+- [LinkedIn](https://www.linkedin.com/in/sajid-hameed-9616a7266/) 
 - [Portfolio](https://your-portfolio.com)  
