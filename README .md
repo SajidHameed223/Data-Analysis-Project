@@ -47,6 +47,6 @@ This project analyzes sales data from multiple CSV files, performs data cleaning
 - Peak orders were placed around **7 PM**.  
 - iPhone and Lightning Cable were frequently bought together.  
 
-## 🔗 Links
-- [LinkedIn](https://linkedin.com/in/your-profile)  
+## 🔗 Link
+- [Sajid Hameed]([(https://www.linkedin.com/in/sajid-hameed-9616a7266/))  
 - [Portfolio](https://your-portfolio.com)  
